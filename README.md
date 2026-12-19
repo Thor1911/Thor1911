@@ -1,6 +1,6 @@
 ## Thorben Ringmayer
 
-i’m interested in what models learn while we’re busy teaching them something else
+trying to make a few predictions come true
 
 i build things to settle arguments<br>
 mostly with myself
